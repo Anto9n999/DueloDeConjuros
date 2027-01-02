@@ -1,0 +1,24 @@
+DUELO DE CONJUROS - SONIDOS / SOUNDS
+
+Todos los sonidos son CC0 1.0 (dominio publico): uso comercial gratuito, sin obligacion de citar.
+All sounds are CC0 1.0 (public domain): free for commercial use, no attribution required.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Recortados, mezclados y nivelados con scripts/sonidos.mjs a partir de:
+
+rubberduck (OpenGameArt)
+  https://opengameart.org/content/80-cc0-rpg-sfx
+  https://opengameart.org/content/80-cc0-creature-sfx
+  https://opengameart.org/content/100-cc0-sfx
+  https://opengameart.org/content/100-cc0-sfx-2
+  https://opengameart.org/content/50-cc0-sci-fi-sfx
+Otros (OpenGameArt)
+  https://opengameart.org/content/3-dark-magic-spells
+  https://opengameart.org/content/ghost-breath
+  https://opengameart.org/content/heartbeat-sounds
+  https://opengameart.org/content/ambient-bird-sounds
+
+El cuchillo (silbido, corte y los giros de los cuchillos especiales) esta generado por ordenador para este juego.
+The knife sounds were synthesized for this game.
+
+Licencia comprobada en cada pagina el 2027-01-01.
